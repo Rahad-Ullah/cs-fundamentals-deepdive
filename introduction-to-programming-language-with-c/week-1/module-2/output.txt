@@ -1,1 +1,2 @@
-Purchase the burger
+Order the burger
+Order a lemon juice
