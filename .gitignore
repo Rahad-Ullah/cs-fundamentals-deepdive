@@ -1,3 +1,5 @@
 dist
 output
 *.exe
+input.txt
+output.txt
