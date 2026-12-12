@@ -13,5 +13,8 @@ int main()
     double d = 31787845.14162457; // precision -> 15-17 total digits
     printf("%lf\n", d);
 
+    char e = 'x';   // max size
+    printf("%c", e);
+
     return 0;
 }
