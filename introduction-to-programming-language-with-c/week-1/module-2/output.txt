@@ -1,4 +1,1 @@
-sum: 17
-sub: 13
-mul: 30
-div: 7
+mod: 1
